@@ -1,8 +1,20 @@
 # The Rocky Horror Show
 
-The Rocky Horror Show, as it was on the 128K Spectrum in 1985, enhanced for the ZX Spectrum Next. It is the same game with new pictures in 256 colours, hardware sprites, and movement in every frame.
+The Rocky Horror Show, as it was on the 128K Spectrum in 1985, enhanced for the ZX Spectrum Next. It is the same game with new pictures in 256 colours, hardware sprites, and movement in every frame. It is made with [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 Brad or Janet is stuck in a machine behind the curtain of Frank's stage. You are the other one. Find the 15 pieces of the machine, carry them back one at a time, and get out before the clock is at 0.
+
+<img src="docs/screenshots/title.png" width="256" height="192" alt="The title in dripping red letters, with four dancers who do the Time Warp"> <img src="docs/screenshots/frank.png" width="256" height="192" alt="Frank talks to Brad in the dining room, with Rocky and Magenta near the table"> <img src="docs/screenshots/stage.png" width="256" height="192" alt="The stage with the curtain up and the machine partly built, with Rocky, Brad, Janet, Eddie and Riff-Raff in front">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [The Rocky Horror Show Enhancer](https://spun.nextbestnetwork.com/catalogue/xus81e). On a Next with SPUN:
+
+```
+.spun get xus81e
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/xus81e/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/the_rocky_horror_show](https://www.stalepixels.com/dev/spooge/the_rocky_horror_show/).
 
 ## What you need
 
